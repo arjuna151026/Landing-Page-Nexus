@@ -1,0 +1,177 @@
+{
+  "meta": {
+    "title": "Nexus Tech Society — Where Student Builders Grow",
+    "description": "A campus organization for students who want to learn, build, and compete in technology alongside a supportive community."
+  },
+  "nav": {
+    "brand": "Nexus Tech Society",
+    "links": [
+      { "label": "About", "href": "#tentang" },
+      { "label": "Programs", "href": "#program" },
+      { "label": "Gallery", "href": "#dokumentasi" },
+      { "label": "Contact", "href": "#kontak" }
+    ],
+    "cta": "Join Us"
+  },
+  "hero": {
+    "eyebrow": "CAMPUS ORGANIZATION · TECH DIVISION",
+    "headlinePrefix": "Where student ideas become",
+    "headlineHighlight": "products, community, and real achievements.",
+    "subheadline": "Nexus Tech Society brings together students from every major to learn digital product development, ship real projects, and represent campus at national tech competitions.",
+    "ctaPrimary": "Become a Member",
+    "ctaSecondary": "See Our Programs",
+    "techStackLabel": "Tools we use every day",
+    "techStack": ["Next.js", "Laravel", "React", "Tailwind CSS", "MySQL", "Git"],
+    "stats": [
+      { "value": "320+", "label": "Active members" },
+      { "value": "48", "label": "Projects & events delivered" },
+      { "value": "17", "label": "National competition trophies" },
+      { "value": "9", "label": "Industry & community partners" }
+    ]
+  },
+  "about": {
+    "eyebrow": "ABOUT US",
+    "title": "One organization, three ways to keep growing.",
+    "description": "Nexus Tech Society exists to bridge students who are curious about technology but unsure where to start. We provide a structured learning path, collaborative projects, and a stage for competition.",
+    "vision": {
+      "label": "Vision",
+      "text": "To be the most trusted platform for student tech talent development on campus, producing graduates ready to build digital products from their first year."
+    },
+    "mission": {
+      "label": "Mission",
+      "items": [
+        "Run regular training in software development, product design, and data.",
+        "Connect members with real projects alongside industry partners and local small businesses.",
+        "Encourage active participation in national and international tech competitions.",
+        "Build an open collaboration culture across majors and class years."
+      ]
+    },
+    "valuesTitle": "What we stand for",
+    "values": [
+      {
+        "icon": "compass",
+        "title": "Curiosity",
+        "description": "We encourage members to keep asking, experimenting, and trying things beyond the classroom syllabus."
+      },
+      {
+        "icon": "users",
+        "title": "Collaboration",
+        "description": "Every project spans divisions — design, engineering, and research work together, never in isolation."
+      },
+      {
+        "icon": "target",
+        "title": "Outcome-Driven",
+        "description": "Learning points toward real output: shipped products, strong portfolios, and measurable achievements."
+      },
+      {
+        "icon": "heart-handshake",
+        "title": "Open & Supportive",
+        "description": "No question is too basic. New members are mentored by seniors from day one."
+      }
+    ]
+  },
+  "programs": {
+    "eyebrow": "PROGRAMS",
+    "title": "Programs that meet you from beginner to competition-ready.",
+    "description": "Four core activity pillars running year-round, open to every member regardless of prior experience.",
+    "items": [
+      {
+        "title": "Onboarding Bootcamp",
+        "date": "Every New Semester",
+        "status": "Recurring",
+        "category": "Workshop",
+        "description": "A 4-week intensive for new members covering programming basics, product design, and how project teams operate."
+      },
+      {
+        "title": "Nexus Build Week",
+        "date": "March 2026",
+        "status": "Registration Open",
+        "category": "Competition",
+        "description": "A 48-hour internal hackathon. Cross-major teams build digital product prototypes for real problems around campus."
+      },
+      {
+        "title": "Industry Mentoring Circle",
+        "date": "Monthly",
+        "status": "Recurring",
+        "category": "Mentoring",
+        "description": "Q&A and portfolio review sessions with practitioners from our partner tech companies."
+      },
+      {
+        "title": "Study Jam: Data & AI",
+        "date": "Every Friday Afternoon",
+        "status": "Recurring",
+        "category": "Workshop",
+        "description": "A peer-led study group on data analysis and basic machine learning, rotated among senior members."
+      },
+      {
+        "title": "National Competition Delegation",
+        "date": "Year-Round",
+        "status": "Periodic Selection",
+        "category": "Competition",
+        "description": "Coaching for selected teams representing campus at IT Fest, national hackathons, and inter-university UI/UX contests."
+      },
+      {
+        "title": "Nexus Social Impact Day",
+        "date": "November 2026",
+        "status": "Coming Soon",
+        "category": "Social",
+        "description": "A service activity: building simple digital systems for small businesses and schools near campus."
+      }
+    ]
+  },
+  "gallery": {
+    "eyebrow": "GALLERY",
+    "title": "Moments from our classrooms, workshops, and competition stages.",
+    "description": "A selection of documentation from our activities throughout the current term.",
+    "filters": ["All", "Workshop", "Social", "Competition"],
+    "items": [
+      { "src": "https://images.unsplash.com/photo-1531482615713-2afd69097998?w=800&q=80", "alt": "Coding workshop session with new members", "category": "Workshop" },
+      { "src": "https://images.unsplash.com/photo-1515187029135-18ee286d815b?w=800&q=80", "alt": "Group discussion in the studio space", "category": "Workshop" },
+      { "src": "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?w=800&q=80", "alt": "Team presenting in front of an industry mentor", "category": "Competition" },
+      { "src": "https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=800&q=80", "alt": "Members bonding during a social activity", "category": "Social" },
+      { "src": "https://images.unsplash.com/photo-1556761175-5973dc0f32e7?w=800&q=80", "alt": "Hackathon team planning their strategy", "category": "Competition" },
+      { "src": "https://images.unsplash.com/photo-1543269865-cbf427effbad?w=800&q=80", "alt": "Community service activity with a local business", "category": "Social" },
+      { "src": "https://images.unsplash.com/photo-1591115765373-5207764f72e7?w=800&q=80", "alt": "Members sketching out a product plan", "category": "Workshop" },
+      { "src": "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?w=800&q=80", "alt": "Celebrating a competition win", "category": "Competition" }
+    ]
+  },
+  "contact": {
+    "eyebrow": "GET IN TOUCH",
+    "title": "Have a question or want to collaborate?",
+    "description": "Fill out the form below or reach us directly through the channels below — we usually reply within 24 hours.",
+    "form": {
+      "nameLabel": "Full Name",
+      "namePlaceholder": "Your name",
+      "emailLabel": "Email Address",
+      "emailPlaceholder": "you@campus.ac.id",
+      "messageLabel": "Message",
+      "messagePlaceholder": "Tell us what you'd like to ask or discuss...",
+      "submit": "Send Message"
+    },
+    "info": {
+      "addressLabel": "Secretariat Address",
+      "address": "Student Center Building, 2nd Floor, Main Campus, Jl. Pendidikan No. 1",
+      "emailLabel": "Official Email",
+      "email": "hello@nexustechsociety.org",
+      "socialLabel": "Social Media",
+      "social": [
+        { "platform": "Instagram", "handle": "@nexustechsociety", "href": "#" },
+        { "platform": "LinkedIn", "handle": "Nexus Tech Society", "href": "#" },
+        { "platform": "YouTube", "handle": "Nexus Tech Society", "href": "#" }
+      ]
+    }
+  },
+  "footer": {
+    "brand": "Nexus Tech Society",
+    "tagline": "A space for campus tech builders.",
+    "quickLinksTitle": "Quick Links",
+    "quickLinks": [
+      { "label": "About", "href": "#tentang" },
+      { "label": "Programs", "href": "#program" },
+      { "label": "Gallery", "href": "#dokumentasi" },
+      { "label": "Contact", "href": "#kontak" }
+    ],
+    "copyright": "© 2026 Nexus Tech Society. All rights reserved.",
+    "builtWith": "Built for IT FEST 2026"
+  }
+}

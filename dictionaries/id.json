@@ -1,0 +1,177 @@
+{
+  "meta": {
+    "title": "Nexus Tech Society — Ruang Berkarya Mahasiswa Teknologi",
+    "description": "Organisasi kampus untuk mahasiswa yang ingin belajar, membangun, dan berkompetisi di bidang teknologi bersama komunitas yang suportif."
+  },
+  "nav": {
+    "brand": "Nexus Tech Society",
+    "links": [
+      { "label": "Tentang", "href": "#tentang" },
+      { "label": "Program", "href": "#program" },
+      { "label": "Dokumentasi", "href": "#dokumentasi" },
+      { "label": "Kontak", "href": "#kontak" }
+    ],
+    "cta": "Gabung Sekarang"
+  },
+  "hero": {
+    "eyebrow": "ORGANISASI KAMPUS · DIVISI TEKNOLOGI",
+    "headlinePrefix": "Tempat ide mahasiswa jadi",
+    "headlineHighlight": "produk, komunitas, dan prestasi nyata.",
+    "subheadline": "Nexus Tech Society menghimpun mahasiswa lintas jurusan untuk belajar pengembangan produk digital, mengerjakan proyek nyata, dan mewakili kampus di kompetisi teknologi nasional.",
+    "ctaPrimary": "Daftar Jadi Anggota",
+    "ctaSecondary": "Lihat Program Kerja",
+    "techStackLabel": "Tools yang kami pakai sehari-hari",
+    "techStack": ["Next.js", "Laravel", "React", "Tailwind CSS", "MySQL", "Git"],
+    "stats": [
+      { "value": "320+", "label": "Anggota aktif" },
+      { "value": "48", "label": "Proyek & event terlaksana" },
+      { "value": "17", "label": "Trofi kompetisi nasional" },
+      { "value": "9", "label": "Mitra industri & komunitas" }
+    ]
+  },
+  "about": {
+    "eyebrow": "TENTANG KAMI",
+    "title": "Satu organisasi, tiga cara untuk terus bertumbuh.",
+    "description": "Nexus Tech Society berdiri untuk menjembatani mahasiswa yang antusias dengan teknologi tapi belum tahu harus mulai dari mana. Kami menyediakan jalur belajar terstruktur, proyek kolaboratif, dan panggung kompetisi.",
+    "vision": {
+      "label": "Visi",
+      "text": "Menjadi wadah pengembangan talenta teknologi mahasiswa yang paling dipercaya di kampus, melahirkan lulusan yang siap membangun produk digital sejak bangku kuliah."
+    },
+    "mission": {
+      "label": "Misi",
+      "items": [
+        "Menyelenggarakan pelatihan rutin di bidang pengembangan software, desain produk, dan data.",
+        "Menghubungkan anggota dengan proyek nyata bersama mitra industri dan UMKM sekitar kampus.",
+        "Mendorong partisipasi aktif dalam kompetisi teknologi tingkat nasional dan internasional.",
+        "Membangun budaya kolaborasi terbuka lintas jurusan dan angkatan."
+      ]
+    },
+    "valuesTitle": "Nilai yang kami pegang",
+    "values": [
+      {
+        "icon": "compass",
+        "title": "Rasa Ingin Tahu",
+        "description": "Kami mendorong anggota untuk terus bertanya, bereksperimen, dan tidak takut mencoba hal baru di luar mata kuliah."
+      },
+      {
+        "icon": "users",
+        "title": "Kolaborasi",
+        "description": "Setiap proyek dikerjakan lintas divisi — desain, engineering, dan riset saling melengkapi, bukan berjalan sendiri-sendiri."
+      },
+      {
+        "icon": "target",
+        "title": "Berorientasi Hasil",
+        "description": "Belajar diarahkan pada output nyata: produk yang jalan, portofolio yang kuat, dan prestasi yang bisa diukur."
+      },
+      {
+        "icon": "heart-handshake",
+        "title": "Terbuka & Suportif",
+        "description": "Tidak ada pertanyaan yang terlalu dasar. Anggota baru dibimbing anggota senior sejak hari pertama."
+      }
+    ]
+  },
+  "programs": {
+    "eyebrow": "PROGRAM KERJA",
+    "title": "Program yang menemani perjalananmu dari pemula sampai kompetitif.",
+    "description": "Empat pilar kegiatan utama kami sepanjang tahun, terbuka untuk seluruh anggota tanpa syarat pengalaman sebelumnya.",
+    "items": [
+      {
+        "title": "Bootcamp Onboarding",
+        "date": "Setiap Awal Semester",
+        "status": "Rutin",
+        "category": "Workshop",
+        "description": "Pelatihan intensif 4 minggu untuk anggota baru: dasar pemrograman, desain produk, dan cara kerja tim proyek."
+      },
+      {
+        "title": "Nexus Build Week",
+        "date": "Maret 2026",
+        "status": "Pendaftaran Dibuka",
+        "category": "Kompetisi",
+        "description": "Hackathon internal 48 jam. Tim lintas jurusan membangun prototipe produk digital untuk masalah nyata di sekitar kampus."
+      },
+      {
+        "title": "Industry Mentoring Circle",
+        "date": "Setiap Bulan",
+        "status": "Rutin",
+        "category": "Mentoring",
+        "description": "Sesi tanya jawab dan review portofolio bersama praktisi dari perusahaan teknologi mitra organisasi."
+      },
+      {
+        "title": "Study Jam: Data & AI",
+        "date": "Setiap Jumat Sore",
+        "status": "Rutin",
+        "category": "Workshop",
+        "description": "Kelas belajar bersama seputar analisis data dan machine learning dasar, dipandu anggota senior secara bergilir."
+      },
+      {
+        "title": "Delegasi Kompetisi Nasional",
+        "date": "Sepanjang Tahun",
+        "status": "Seleksi Berkala",
+        "category": "Kompetisi",
+        "description": "Pembinaan tim terpilih untuk mewakili kampus di IT Fest, hackathon nasional, dan lomba UI/UX antar universitas."
+      },
+      {
+        "title": "Nexus Social Impact Day",
+        "date": "November 2026",
+        "status": "Segera Hadir",
+        "category": "Sosial",
+        "description": "Kegiatan pengabdian: membangun sistem digital sederhana untuk UMKM dan sekolah di sekitar kampus."
+      }
+    ]
+  },
+  "gallery": {
+    "eyebrow": "DOKUMENTASI",
+    "title": "Momen dari ruang belajar, workshop, dan panggung kompetisi.",
+    "description": "Sebagian dokumentasi kegiatan kami sepanjang periode kepengurusan berjalan.",
+    "filters": ["Semua", "Workshop", "Social", "Lomba"],
+    "items": [
+      { "src": "https://images.unsplash.com/photo-1531482615713-2afd69097998?w=800&q=80", "alt": "Sesi workshop coding bersama anggota baru", "category": "Workshop" },
+      { "src": "https://images.unsplash.com/photo-1515187029135-18ee286d815b?w=800&q=80", "alt": "Diskusi kelompok dalam ruang studio", "category": "Workshop" },
+      { "src": "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?w=800&q=80", "alt": "Presentasi tim di depan mentor industri", "category": "Lomba" },
+      { "src": "https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=800&q=80", "alt": "Suasana akrab kegiatan sosial anggota", "category": "Social" },
+      { "src": "https://images.unsplash.com/photo-1556761175-5973dc0f32e7?w=800&q=80", "alt": "Tim hackathon sedang menyusun strategi", "category": "Lomba" },
+      { "src": "https://images.unsplash.com/photo-1543269865-cbf427effbad?w=800&q=80", "alt": "Kegiatan pengabdian bersama UMKM lokal", "category": "Social" },
+      { "src": "https://images.unsplash.com/photo-1591115765373-5207764f72e7?w=800&q=80", "alt": "Anggota berdiskusi menyusun rancangan produk", "category": "Workshop" },
+      { "src": "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?w=800&q=80", "alt": "Momen perayaan setelah memenangkan kompetisi", "category": "Lomba" }
+    ]
+  },
+  "contact": {
+    "eyebrow": "HUBUNGI KAMI",
+    "title": "Punya pertanyaan atau ingin berkolaborasi?",
+    "description": "Isi formulir di bawah atau hubungi kami langsung lewat kanal berikut — tim kami biasanya membalas dalam 1x24 jam.",
+    "form": {
+      "nameLabel": "Nama Lengkap",
+      "namePlaceholder": "Tulis nama kamu",
+      "emailLabel": "Alamat Email",
+      "emailPlaceholder": "nama@kampus.ac.id",
+      "messageLabel": "Pesan",
+      "messagePlaceholder": "Ceritakan apa yang ingin kamu tanyakan atau diskusikan...",
+      "submit": "Kirim Pesan"
+    },
+    "info": {
+      "addressLabel": "Alamat Sekretariat",
+      "address": "Gedung Student Center Lt. 2, Kampus Utama, Jl. Pendidikan No. 1",
+      "emailLabel": "Email Resmi",
+      "email": "halo@nexustechsociety.org",
+      "socialLabel": "Media Sosial",
+      "social": [
+        { "platform": "Instagram", "handle": "@nexustechsociety", "href": "#" },
+        { "platform": "LinkedIn", "handle": "Nexus Tech Society", "href": "#" },
+        { "platform": "YouTube", "handle": "Nexus Tech Society", "href": "#" }
+      ]
+    }
+  },
+  "footer": {
+    "brand": "Nexus Tech Society",
+    "tagline": "Ruang berkarya mahasiswa teknologi kampus.",
+    "quickLinksTitle": "Navigasi Cepat",
+    "quickLinks": [
+      { "label": "Tentang", "href": "#tentang" },
+      { "label": "Program", "href": "#program" },
+      { "label": "Dokumentasi", "href": "#dokumentasi" },
+      { "label": "Kontak", "href": "#kontak" }
+    ],
+    "copyright": "© 2026 Nexus Tech Society. Seluruh hak cipta dilindungi.",
+    "builtWith": "Dibangun untuk IT FEST 2026"
+  }
+}
