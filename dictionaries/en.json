@@ -29,6 +29,27 @@
       { "value": "9", "label": "Industry & community partners" }
     ]
   },
+  "join": {
+    "backHome": "Back to Home",
+    "panelTagline": "You can easily",
+    "panelHeadline": "Access every program, community, and archive from Nexus Tech Society anytime, anywhere.",
+    "title": "Create an Account",
+    "subtitle": "Join 320+ other students and start your journey into technology with us.",
+    "form": {
+      "nameLabel": "Full Name",
+      "namePlaceholder": "Your name",
+      "emailLabel": "Campus Email",
+      "emailPlaceholder": "you@campus.ac.id",
+      "passwordLabel": "Password",
+      "passwordPlaceholder": "At least 8 characters",
+      "submit": "Create Account"
+    },
+    "successMessage": "Registration received! Our team will reach out via email.",
+    "dividerText": "or continue with",
+    "providers": ["Google", "Discord", "Instagram"],
+    "alreadyHaveAccount": "Already have an account?",
+    "signIn": "Sign in"
+  },
   "about": {
     "eyebrow": "ABOUT US",
     "title": "One organization, three ways to keep growing.",

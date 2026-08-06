@@ -2,6 +2,7 @@
 
 import { useMemo, useState, type FormEvent } from "react";
 import Image from "next/image";
+import Link from "next/link";
 import {
   ArrowRight,
   Calendar,
@@ -73,7 +74,7 @@ export default function HomeClient({ dict, locale }: HomeClientProps) {
     <>
       <SiteHeader nav={dict.nav} locale={locale} />
       <main id="top" className="overflow-x-hidden">
-        <HeroSection hero={dict.hero} />
+        <HeroSection hero={dict.hero} locale={locale} />
         <AboutSection about={dict.about} />
         <ProgramsSection programs={dict.programs} />
         <GallerySection gallery={dict.gallery} />
@@ -87,7 +88,7 @@ export default function HomeClient({ dict, locale }: HomeClientProps) {
 /* ------------------------------------------------------------------ */
 /* 2. HERO SECTION                                                     */
 /* ------------------------------------------------------------------ */
-function HeroSection({ hero }: { hero: Dictionary["hero"] }) {
+function HeroSection({ hero, locale }: { hero: Dictionary["hero"]; locale: string }) {
   return (
     <section className="relative isolate flex min-h-screen items-center justify-center overflow-hidden bg-aurora-hero px-6 pb-20 pt-32 sm:pt-40">
       {/* Ambient drifting glow shapes, echoing the "Focus" glass-button reference */}
@@ -137,13 +138,13 @@ function HeroSection({ hero }: { hero: Dictionary["hero"] }) {
         </p>
 
         <div className="mt-9 flex animate-fade-up flex-col gap-3 [animation-delay:200ms] sm:flex-row">
-          <a
-            href="#kontak"
+          <Link
+            href={`/${locale}/join`}
             className="group flex items-center justify-center gap-2 rounded-full bg-white px-6 py-3.5 text-sm font-semibold text-ink shadow-glow transition-transform hover:-translate-y-0.5"
           >
             {hero.ctaPrimary}
             <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
-          </a>
+          </Link>
           <a
             href="#program"
             className="rounded-full border border-white/25 bg-white/5 px-6 py-3.5 text-sm font-semibold text-white backdrop-blur transition-colors hover:bg-white/15"

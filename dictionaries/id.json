@@ -29,6 +29,27 @@
       { "value": "9", "label": "Mitra industri & komunitas" }
     ]
   },
+  "join": {
+    "backHome": "Kembali ke Beranda",
+    "panelTagline": "Kamu bisa dengan mudah",
+    "panelHeadline": "Akses seluruh program, komunitas, dan dokumentasi Nexus Tech Society kapan saja, di mana saja.",
+    "title": "Buat Akun Baru",
+    "subtitle": "Gabung dengan 320+ mahasiswa lain dan mulai perjalananmu di dunia teknologi bersama kami.",
+    "form": {
+      "nameLabel": "Nama Lengkap",
+      "namePlaceholder": "Tulis nama kamu",
+      "emailLabel": "Email Kampus",
+      "emailPlaceholder": "nama@kampus.ac.id",
+      "passwordLabel": "Kata Sandi",
+      "passwordPlaceholder": "Minimal 8 karakter",
+      "submit": "Daftar Sekarang"
+    },
+    "successMessage": "Pendaftaran tercatat! Tim kami akan menghubungimu lewat email.",
+    "dividerText": "atau lanjutkan dengan",
+    "providers": ["Google", "Discord", "Instagram"],
+    "alreadyHaveAccount": "Sudah punya akun?",
+    "signIn": "Masuk"
+  },
   "about": {
     "eyebrow": "TENTANG KAMI",
     "title": "Satu organisasi, tiga cara untuk terus bertumbuh.",
